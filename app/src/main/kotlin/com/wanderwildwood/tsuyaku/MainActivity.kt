@@ -5,14 +5,11 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.ContentResolver
 import android.content.Intent
-import android.content.pm.PackageManager
-import android.provider.MediaStore
 import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.platform.LocalCursorBlinkEnabled
@@ -47,7 +44,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var desk: Desk
     private var showLanguages by mutableStateOf(false)
 
-    private val camera = registerForActivityResult(ActivityResultContracts.TakePicture()) { saved ->
+    private val camera = registerForActivityResult(Cameras.TakePicture()) { saved ->
         val shot = cameraFile()
         if (saved && shot.length() > 0) {
             shot.renameTo(app.memory.picture)
@@ -207,10 +204,8 @@ class MainActivity : ComponentActivity() {
     private fun cameraFile() = File(cacheDir, "camera/shot.jpg")
 
     // Android 11+ shows only what <queries> names; the manifest lists IMAGE_CAPTURE. The button
-    // is offered only when a camera app really answers it.
-    private fun cameraAvailable(): Boolean = runCatching {
-        packageManager.resolveActivity(Intent(MediaStore.ACTION_IMAGE_CAPTURE), PackageManager.MATCH_DEFAULT_ONLY) != null
-    }.getOrDefault(false)
+    // is offered only when a camera app really answers it (see Cameras).
+    private fun cameraAvailable(): Boolean = Cameras.target(this) != null
 
     private fun openCamera() {
         val file = cameraFile()
