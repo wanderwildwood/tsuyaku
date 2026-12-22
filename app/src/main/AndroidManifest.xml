@@ -4,6 +4,9 @@
     <!-- Only to download a language when one is asked for. Translating, reading pictures and
          recognizing a language all happen on the phone. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- KeepRunning: long work goes on after the app is left. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
 
     <uses-feature
         android:name="android.hardware.camera"
@@ -113,6 +116,7 @@
                 android:resource="@xml/file_paths" />
         </provider>
 
+        <service android:name=".KeepRunning" android:exported="false" />
     </application>
 
 </manifest>

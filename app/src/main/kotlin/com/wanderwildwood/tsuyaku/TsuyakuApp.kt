@@ -1,5 +1,7 @@
 package com.wanderwildwood.tsuyaku
 
+import kotlinx.coroutines.flow.map
+import com.wanderwildwood.tsuyaku.engine.PackState
 import android.app.Application
 import android.content.ComponentCallbacks2
 import android.content.Context
@@ -37,6 +39,7 @@ class TsuyakuApp : Application() {
         memory = Memory(this)
         packs = Packs(Catalog.load(this), Storage(this), scope)
         translator = TranslationService(packs)
+        KeepRunning.whileBusy(this, scope, packs.states.map { all -> all.values.any { it is PackState.Getting } })
         packs.refresh()
     }
 
