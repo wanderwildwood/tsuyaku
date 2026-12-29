@@ -1,5 +1,7 @@
 # Privacy
 
+Last updated 29 December 2026.
+
 Translate translates on the phone. The text you give it, typed, shared, selected in another
 app or read from a picture, is never sent anywhere.
 
@@ -99,3 +101,13 @@ Similar laws elsewhere, such as the CCPA in California, give you the right to kn
 
 Since Translate keeps what it stores only on your phone, you can exercise most of these rights yourself: clear the text on the main screen, delete a language on the languages screen, clear the app's data in Android's settings, or uninstall the app, which deletes all of it. For anything you cannot do yourself, write to the address above.
 <!-- /shared-about privacy section -->
+
+<!-- shared-about legal section -->
+## Legal basis (EU / EEA and UK)
+
+The app gives the developer no personal data, so the developer needs no legal basis for it under the GDPR. What the app does on this phone, it does for you and for your own use. When it contacts a service or a server, it does so to provide a feature you use (Article 6(1)(b) GDPR).
+
+## How long data is kept
+
+What the app keeps on this phone stays until you delete it, clear the app's data in Android's settings or uninstall the app. Anything saved, shared or synced outside the app stays there until it is removed there. How long a service or a server keeps a request is set by whoever runs it.
+<!-- /shared-about legal section -->
