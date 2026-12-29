@@ -25,8 +25,8 @@ android {
         // The Kompakt runs Android 12 (API 31); nothing here needs anything newer.
         minSdk = 31
         targetSdk = 31
-        versionCode = 64
-        versionName = "0.9.33"
+        versionCode = 65
+        versionName = "0.9.34"
         ndk { abiFilters += abis }
     }
 
