@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Übersetzen</string>
+    <!-- In other apps' selected-text menus, beside Copy and Define -->
+    <string name="translate_label">Übersetzen</string>
+    <!-- In the share sheet, for text and pictures -->
+    <string name="share_label">Übersetzen</string>
+
+    <!-- Read aloud by a screen reader -->
+    <string name="cd_back">Zurück</string>
+    <string name="cd_about">Über</string>
+    <string name="cd_languages">Sprachen</string>
+    <string name="cd_swap">Die Sprachen tauschen</string>
+    <string name="cd_camera">Foto zum Übersetzen aufnehmen</string>
+    <string name="cd_picture">Ein Bild übersetzen</string>
+    <string name="cd_from">Aus %1$s übersetzen</string>
+    <string name="cd_to">Ins %1$s übersetzen</string>
+
+    <!-- ============================================================ -->
+    <!-- The main screen -->
+
+    <string name="input_hint">Text eingeben oder einfügen</string>
+    <!-- A row that asks before it acts; see the house rule "<action> — tap again" -->
+    <string name="clear">Leeren</string>
+    <string name="clear_armed">Leeren — tippe erneut</string>
+    <string name="translating">Wird übersetzt…</string>
+    <string name="reading_picture">Bild wird gelesen…</string>
+    <!-- Over text that came from a picture -->
+    <string name="from_picture">Aus einem Bild gelesen. Korrigiere, was falsch erkannt wurde.</string>
+    <string name="wrong_language">Das sieht nicht nach %1$s aus. Es sieht nach %2$s aus.</string>
+    <string name="no_words">Keine Wörter im Bild gefunden.</string>
+    <string name="picture_unreadable">Dieses Bild konnte nicht geöffnet werden.</string>
+    <string name="no_camera">Auf diesem Telefon gibt es keine Kamera-App für das Foto.</string>
+    <string name="copy">Kopieren</string>
+    <string name="copied">Kopiert</string>
+    <string name="share">Teilen</string>
+    <string name="nothing_to_share">Auf diesem Telefon gibt es nichts zum Teilen.</string>
+
+    <!-- When no language has been downloaded yet -->
+    <string name="none_yet">Zum Übersetzen braucht es eine Sprache. Jede wird einmal heruntergeladen, 15 bis 80 MB, und danach verlässt nichts mehr das Telefon.</string>
+    <string name="choose_language">Sprache wählen</string>
+
+    <!-- %1$s is a language's name -->
+    <string name="missing">%1$s ist noch nicht auf dem Telefon.</string>
+    <!-- %1$s is a language's name -->
+    <string name="get">%1$s laden</string>
+    <!-- %1$s is a language's name. Mozilla has a model one way only. -->
+    <string name="no_model_from_english">Es gibt noch kein Modell von Englisch nach %1$s.</string>
+    <string name="no_model_to_english">Es gibt noch kein Modell von %1$s nach Englisch.</string>
+    <!-- %1$s is the engine's own message -->
+    <string name="failed">Das konnte nicht übersetzt werden: %1$s</string>
+
+    <!-- The language picker -->
+    <string name="pick_from">Übersetzen aus</string>
+    <string name="pick_to">Übersetzen in</string>
+    <string name="more_languages">Weitere Sprachen</string>
+
+    <!-- ============================================================ -->
+    <!-- From another app's selected text -->
+
+    <string name="replace">Durch Übersetzung ersetzen</string>
+    <string name="open">Öffnen</string>
+
+    <!-- ============================================================ -->
+    <!-- Languages -->
+
+    <string name="languages">Sprachen</string>
+    <string name="languages_note">Jede Sprache wird einmal heruntergeladen. Danach nutzt das Übersetzen nie das Netzwerk.</string>
+    <string name="section_here">Auf dem Telefon</string>
+    <string name="section_get">Zum Herunterladen</string>
+    <!-- %1$s is a size such as "54 MB" -->
+    <string name="pack_absent">%1$s</string>
+    <!-- %1$s and %2$s are sizes -->
+    <string name="pack_getting">Wird heruntergeladen, %1$s von %2$s. Tippe zum Beenden.</string>
+    <!-- %1$s is a size -->
+    <string name="pack_here">Auf dem Telefon, %1$s</string>
+    <string name="pack_here_card">Auf der SD-Karte, %1$s</string>
+    <string name="pack_stopped_offline">Beendet: keine Verbindung. Tippe, um es erneut zu versuchen.</string>
+    <string name="pack_stopped_server">Beendet: Der Server hat die Datei nicht gesendet. Tippe, um es erneut zu versuchen.</string>
+    <!-- %1$s is a size -->
+    <string name="pack_stopped_space">Beendet: nicht genug Platz. Benötigt %1$s.</string>
+    <string name="pack_stopped_damaged">Beendet: Eine Datei kam beschädigt an und wurde verworfen. Tippe, um es erneut zu versuchen.</string>
+    <!-- %1$s is a language's name -->
+    <string name="pack_delete_armed">%1$s löschen — tippe erneut</string>
+    <string name="pack_one_way_to_english">Nur nach Englisch</string>
+    <string name="pack_one_way_from_english">Nur aus Englisch</string>
+    <!-- Mozilla serves some models it has not yet released -->
+    <string name="pack_trial">Mozillas Testmodell</string>
+    <string name="pack_no_pictures">Kann es nicht aus Bildern lesen</string>
+    <!-- Joins the parts of a pack's second line -->
+    <string name="joiner">" · "</string>
+    <!-- %1$s is a number of megabytes, already formatted -->
+    <string name="megabytes">%1$s MB</string>
+
+    <!-- ============================================================ -->
+    <!-- About -->
+
+    <string name="about_title">Übersetzen %1$s</string>
+    <string name="about_what">Übersetzt auf diesem Telefon zwischen Englisch und vielen anderen Sprachen, ohne deinen Text irgendwohin zu senden. Wähle in einer beliebigen App Text aus und wähle Übersetzen, oder teile Text oder ein Bild an die App.</string>
+    <string name="about_privacy_title">Datenschutz</string>
+    <string name="about_privacy">Dein Text bleibt auf diesem Telefon. Die App geht nur online, um eine Sprache herunterzuladen, wenn du eine anforderst: die Übersetzungsdateien aus Mozillas Speicher unter storage.googleapis.com und die Dateien zum Lesen von Bildern von Tesseract unter raw.githubusercontent.com. Diese Anfragen enthalten kein Konto und nichts von dem, was du geschrieben hast, aber diese Server sehen die Internetadresse dieses Telefons, wie jeder Server es tut. Mozillas Speicher läuft auf Google Cloud; Google, Mozilla und GitHub sind von dieser App unabhängig, und was sie von einem Download sehen, decken ihre eigenen Datenschutzerklärungen ab. Es gibt keine Werbung, keine Analysen und kein Tracking. Beim Übersetzen wird nichts gesendet. „Lamas füttern“ in „Über“ öffnet eine Spendenseite (square.link) in deinem Browser, nur wenn du darauf drückst. Die App sendet nichts dorthin; wenn du spendest, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_terms_title">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License, Version 3 only. Sie kommt ohne Gewährleistung: Nutzung auf eigenes Risiko.\n\nMaschinelle Übersetzung kann falsch sein. Verlass dich nicht darauf, wo ein Fehler jemandem schaden könnte: Medizin, Recht, Sicherheit, Geld.\n\nDiese App wird nicht von Mozilla, dem Bergamot-Projekt, Tesseract oder den Autoren von Offline Translator hergestellt oder unterstützt; ihre Arbeit wird unter Lizenzen genannt. Eine Spende über „Lamas füttern“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende dieselbe.</string>
+    <string name="about_feed_the_llamas">Lamas füttern</string>
+    <string name="about_close">Schließen</string>
+    <string name="about_no_browser_address">Es ist kein Browser installiert. Die Adresse lautet %1$s.</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s benötigt hier keinen Lizenztext.</string>
+    <string name="licences_licence">Übersetzen ist freie Software: GPL-3.0-only, Copyright wander wildwood. Es begann als Fork von Offline Translator von David Ventura, dessen Dateien ihren eigenen Hinweis behalten (Version 3 oder jede spätere Version). Worauf es aufbaut, behält seine eigenen Lizenzen, die unten aufgeführt sind.</string>
+    <string name="licences_models_head">Sprachdateien, die du herunterlädst</string>
+    <string name="licences_models">Die Übersetzungsdateien sind nicht in der App. Jede wird heruntergeladen, wenn du sie anforderst, und zwar aus Mozillas Übersetzungsspeicher (dem, aus dem Firefox Seiten übersetzt), und Mozilla veröffentlicht sie unter der Mozilla Public License 2.0. Sie wurden vom Firefox-Translations-Projekt mit öffentlich verfügbaren Textsammlungen trainiert. Die Dateien zum Lesen von Bildern stammen aus dem tessdata_fast-Satz des Tesseract-Projekts, Apache 2.0. Nicht hergestellt oder unterstützt von Mozilla.</string>
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_back">Zurück</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_mpl">Mozilla Public License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">Schreib an %1$s</string>
+    <string name="about_no_mail_app">Es ist keine E-Mail-App installiert. Die Adresse lautet %1$s.</string>
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood hergestellt, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon. Das Einzige, was hinausgeht, sind die oben beschriebenen Sprachdownloads: Jeder ist eine Anfrage an Mozillas Speicher oder an GitHub nach einer Sprachdatei und enthält den Namen dieser Datei und nichts von dem, was du geschrieben hast. Beim Entwickler kommt nichts an.</string>
+    <string name="privacy_contact_title">Wie du uns erreichst</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder zu allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du verlangen, die über dich gespeicherten Daten einzusehen, sie berichtigen oder löschen zu lassen, ihre Nutzung einzuschränken oder ihr zu widersprechen, eine Kopie mitzunehmen, eine Einwilligung zu widerrufen und dich bei einer Datenschutzbehörde zu beschweren. Da die App das Gespeicherte nur auf deinem Telefon hält, kannst du das meiste selbst tun: den Text auf dem Hauptbildschirm leeren, eine Sprache auf dem Sprachen-Bildschirm löschen, die App-Daten in Androids Einstellungen löschen oder die App deinstallieren.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App liefert dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und deinen eigenen Gebrauch. Wenn sie einen Dienst oder Server kontaktiert, geschieht das zur Bereitstellung einer von dir genutzten Funktion (Art. 6 Abs. 1 lit. b DSGVO).</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in Androids Einstellungen löschst oder die App deinstallierst. Was außerhalb der App gesichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird. Wie lange ein Dienst oder Server eine Anfrage aufbewahrt, bestimmt, wer ihn betreibt.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon installiert ist, folgt die App dessen Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus aktiv ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+    <string name="selection_more">Mehr</string>
+    <!-- KeepRunning: the notification that stands while work goes on after the app is left -->
+    <string name="keep_channel">Downloads</string>
+    <string name="keep_text">Eine Sprache wird heruntergeladen</string>
+</resources>
